@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Usapang Malalim 💬</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app" aria-live="polite">
+    <section id="landingScreen" class="screen landing active">
+      <div>
+        <div class="eyebrow">Ice breaker for meaningful conversations</div>
+        <h1>Usapang Malalim 💬</h1>
+        <p class="subtitle">
+          Pili ng categories, pindutin ang start, tapos sagutin kung anong tanong ang lalabas.
+        </p>
+      </div>
+
+      <button id="startButton" class="primary-button" type="button">
+        Start Asking
+      </button>
+
+      <div class="category-panel" id="categoryPanel">
+        <p class="category-label">Categories</p>
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <section id="gameScreen" class="screen game">
+      <div class="game-top">
+        <div id="categoryPill" class="category-pill">Puso ❤️</div>
+      </div>
+
+      <div class="question-wrap">
+        <article id="questionCard" class="question-card">
+          <p id="questionText" class="question-text"></p>
+        </article>
+      </div>
+
+      <div class="game-actions">
+        <button id="nextButton" class="next-button" type="button">
+          Next Question
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

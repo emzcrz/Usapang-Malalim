@@ -144,11 +144,37 @@ h1 {
   align-self: center;
 }
 
+.return-button {
+  border: 0;
+  cursor: pointer;
+  border-radius: 999px;
+  padding: 14px 24px;
+  font: inherit;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 12px 26px rgba(120, 53, 15, 0.08);
+  transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
 .primary-button:hover,
 .next-button:hover {
   transform: translateY(-2px);
   box-shadow: 0 20px 42px rgba(249, 115, 22, 0.38);
   filter: saturate(1.08);
+}
+
+.return-button:hover {
+  transform: translateY(-2px);
+  background: var(--card-solid);
+  box-shadow: 0 16px 32px rgba(120, 53, 15, 0.12);
+}
+
+.primary-button:active,
+.next-button:active,
+.return-button:active {
+  transform: translateY(0);
 }
 
 .category-panel {
@@ -213,7 +239,8 @@ h1 {
 
 .category-option input:focus-visible + span,
 .primary-button:focus-visible,
-.next-button:focus-visible {
+.next-button:focus-visible,
+.return-button:focus-visible {
   outline: 4px solid var(--ring);
   outline-offset: 3px;
 }
@@ -275,6 +302,8 @@ h1 {
 
 .game-actions {
   display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
   gap: 12px;
 }
